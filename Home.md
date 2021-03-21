@@ -11,4 +11,5 @@ Disadvantages are:
 * The displayed time range is set at two days, though you can go back in time to other pairs of days by setting a days-back form.
 * The graphing is not always perfectly in sync, since the main solar graph and some others are reconstructed from data from >1 API source, which have different time intervals. It turns out that SolarEdge does not use its own API for its native site, but uses entirely different resources.
 * Battery is required, since I have not had much interest in accommodating battery-less installations.
+* The inverter graph is a bit complex, based on the available API data, showing "inverter power" as positive when incoming solar is being exported, but also positive when the battery is discharging.
 

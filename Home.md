@@ -12,4 +12,3 @@ Disadvantages are:
 * The graphing is not always perfectly in sync, since the main solar graph and some others are reconstructed from data from >1 API source, which have different time intervals. It turns out that SolarEdge does not use its own API for its native site, but uses entirely different resources.
 * Battery is required, since I have not had much interest in accommodating battery-less installations.
 
-![Graphic sample](/Volumes/Bumble/House/Solar/Earthwise/Website/Solar Site.png)
